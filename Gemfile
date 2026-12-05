@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 ruby '2.7.5'
 
-gem 'rails', '5.2.8.1'
+gem 'rails', '6.0.6.1'
 
 gem 'pg' 
 
@@ -19,6 +19,7 @@ gem 'jquery-ui-rails'
 gem "mimemagic", "0.3.8"
 gem "ffi", "1.16.3"
 gem 'bootsnap', require: false
+gem 'concurrent-ruby', '1.3.4'
 
 group :development do
   gem 'rails_layout'
