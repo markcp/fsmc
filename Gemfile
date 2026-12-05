@@ -1,12 +1,12 @@
 source 'https://rubygems.org'
 
-ruby '2.6.2'
+ruby '2.7.5'
 
-gem 'rails', '5.2.2.1'
+gem 'rails', '5.2.8.1'
 
-gem 'pg'
+gem 'pg' 
 
-gem 'foundation-rails'
+gem 'foundation-rails', "6.6.2.0"
 gem 'autoprefixer-rails'
 gem 'bcrypt', '~> 3.1.7'
 gem 'sass-rails', '~> 5.0', '>=5.0.6'
@@ -16,6 +16,9 @@ gem 'jquery-rails'
 gem 'turbolinks'
 gem 'jbuilder', '~> 2.0'
 gem 'jquery-ui-rails'
+gem "mimemagic", "0.3.8"
+gem "ffi", "1.16.3"
+gem 'bootsnap', require: false
 
 group :development do
   gem 'rails_layout'
