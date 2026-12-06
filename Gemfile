@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 ruby '2.7.5'
 
-gem 'rails', '6.1.7.10'
+gem 'rails', '7.0.10'
 
 gem 'pg' 
 
@@ -20,6 +20,8 @@ gem "mimemagic", "0.3.8"
 gem "ffi", "1.16.3"
 gem 'bootsnap', require: false
 gem 'concurrent-ruby', '1.3.4'
+gem 'json', '~> 2.6'
+gem 'psych', '~> 3.0'
 
 group :development do
   gem 'rails_layout'
@@ -32,8 +34,6 @@ group :development, :test do
   gem 'spring'
   gem 'minitest-reporters'
   gem 'mini_backtrace'
-  gem 'guard'
-  gem 'guard-minitest'
 end
 
 group :production do
@@ -42,5 +42,5 @@ group :production do
 end
 
 group :doc do
-  gem 'sdoc', '~> 0.4.0', require: false
+  gem 'sdoc', '~> 2.3.2', require: false
 end
